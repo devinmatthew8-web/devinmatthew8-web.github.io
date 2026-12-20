@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect your Tesla</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;background:#111;color:#eee;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:90vh;margin:0;text-align:center;padding:1rem}a.btn{display:inline-block;margin-top:1rem;padding:.8rem 1.6rem;background:#e82127;color:#fff;text-decoration:none;border-radius:8px;font-weight:600}</style>
+<script>
+(function(){
+  var b=new Uint8Array(16);crypto.getRandomValues(b);
+  var state=Array.prototype.map.call(b,function(x){return ('0'+x.toString(16)).slice(-2)}).join('');
+  var url='https://auth.tesla.com/oauth2/v3/authorize?response_type=code&client_id=b885b058-a87e-4999-ae49-07091670d790&redirect_uri=https%3A%2F%2Fdevinmatthew8-web.github.io%2Fcallback&scope=openid%20offline_access%20user_data%20vehicle_device_data%20vehicle_location%20vehicle_cmds%20vehicle_charging_cmds&state='+state;
+  window.__teslaAuthUrl=url;
+  window.addEventListener('DOMContentLoaded',function(){var a=document.getElementById('go');if(a)a.href=url;var m=document.getElementById('mr');if(m)m.content='0;url='+url;});
+  window.location.replace(url);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://auth.tesla.com/oauth2/v3/authorize?response_type=code&amp;client_id=b885b058-a87e-4999-ae49-07091670d790&amp;redirect_uri=https%3A%2F%2Fdevinmatthew8-web.github.io%2Fcallback&amp;scope=openid%20offline_access%20user_data%20vehicle_device_data%20vehicle_location%20vehicle_cmds%20vehicle_charging_cmds&amp;state=NOSCRIPT_NOSTATE"></noscript>
+</head>
+<body>
+<h1>Redirecting to Tesla&hellip;</h1>
+<p>If you aren't redirected automatically, tap the button below.</p>
+<a id="go" class="btn" href="https://auth.tesla.com/oauth2/v3/authorize?response_type=code&amp;client_id=b885b058-a87e-4999-ae49-07091670d790&amp;redirect_uri=https%3A%2F%2Fdevinmatthew8-web.github.io%2Fcallback&amp;scope=openid%20offline_access%20user_data%20vehicle_device_data%20vehicle_location%20vehicle_cmds%20vehicle_charging_cmds">Continue to Tesla</a>
+</body>
+</html>
