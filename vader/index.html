@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vader – Lock Sound &amp; Star Wars Light Show</title>
+  <style>
+    body { margin: 0; background: #050506; color: #f5f5f7; font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: flex; flex-direction: column; align-items: center; padding: 24px; text-align: center; box-sizing: border-box; }
+    h1 { font-size: 26px; margin: 8px 0 4px; color: #ff2a2a; text-shadow: 0 0 12px rgba(255,0,0,.45); }
+    .sub { color: #a1a1aa; margin: 0 0 22px; font-size: 14px; }
+    .card { width: 100%; max-width: 420px; background: #111114; border: 1px solid #3a1010; border-radius: 18px; padding: 18px; margin-bottom: 24px; box-sizing: border-box; display: flex; flex-direction: column; align-items: center; }
+    .card h2 { font-size: 20px; margin: 0 0 12px; }
+    audio { width: 100%; margin-bottom: 14px; }
+    a.btn { display: block; width: 100%; box-sizing: border-box; text-decoration: none; font-weight: 700; font-size: 18px; padding: 16px 20px; border-radius: 12px; background: #b30000; color: #fff; border: 2px solid #ff3b3b; }
+    ol { text-align: left; color: #d4d4d8; font-size: 14px; line-height: 1.5; padding-left: 20px; margin: 14px 0 0; }
+    .note { color: #fbbf24; font-size: 13px; text-align: left; margin: 10px 0 0; line-height: 1.45; }
+    code { background: #1f1f24; padding: 1px 5px; border-radius: 5px; }
+    a.other { color: #a1a1aa; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Vader: Lock Sound &amp; Light Show</h1>
+  <p class="sub">Custom USB goodies for the 2027 Model Y Performance</p>
+
+  <div class="card">
+    <h2>Darth Vader Breathing Lock Sound</h2>
+    <audio controls preload="none" src="LockChime.wav"></audio>
+    <a class="btn" href="LockChime.wav" download="LockChime.wav">Download LockChime.wav</a>
+    <ol>
+      <li>Copy <code>LockChime.wav</code> to the <b>root</b> of a USB drive formatted FAT32 or exFAT. Keep the name exactly <code>LockChime.wav</code>.</li>
+      <li>Plug the drive into Vader.</li>
+      <li>On the touchscreen go to <b>Toybox &rarr; Boombox &rarr; Lock Sound &rarr; USB</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Star Wars Sith Light Show</h2>
+    <a class="btn" href="Vader_StarWars_LightShow.zip" download="Vader_StarWars_LightShow.zip">Download Vader_StarWars_LightShow.zip</a>
+    <ol>
+      <li>Unzip it. You get a folder named <code>LightShow</code> containing <code>lightshow.fseq</code> and <code>lightshow.wav</code>.</li>
+      <li>Copy the whole <code>LightShow</code> folder to the <b>root</b> of a USB drive formatted exFAT or FAT32.</li>
+      <li>Plug the drive into Vader, then go to <b>Toybox &rarr; Light Show &rarr; Schedule Show</b> and pick the custom show.</li>
+    </ol>
+    <p class="note">Heads up: Tesla won't load a custom Light Show from a drive that has a <code>TeslaCam</code> folder (or map/firmware update files) at its root. Use a separate USB drive, or a separate partition, for the Light Show.</p>
+  </div>
+
+  <a class="other" href="/wraps/">Custom Tesla Wraps &rarr;</a>
+</body>
+</html>
